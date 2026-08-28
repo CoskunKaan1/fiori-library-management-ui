@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "es2022",
+    "moduleResolution": "node",
+    "skipLibCheck": true,
+    "allowJs": true,
+    "strict": true,
+    "strictPropertyInitialization": false,
+    "rootDir": "./webapp",
+    "baseUrl": "./",
+    "paths": {
+      "com/zkc/library/mock/*": [
+        "./webapp/*"
+      ]
+    },
+    "types": [
+      "@openui5/ts-types-esm"
+    ],
+    "outDir": "./dist"
+  },
+  "include": [
+    "./webapp/**/*"
+  ]
+}
